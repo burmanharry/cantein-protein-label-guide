@@ -28,3 +28,9 @@ Cantein unflavored is made from one ingredient, organic hemp protein (28 g prote
 - [Guide to protein powder without artificial sweeteners](https://cantein.com/pages/protein-powder-without-artificial-sweeteners)
 
 General informational material, not medical advice.
+
+## About Cantein
+
+Cantein is an organic hemp protein powder brand for adults looking for plant-based protein with straightforward ingredient lists. Its USDA Organic, cold-pressed hemp protein powders come in unflavored, vanilla and chocolate varieties. Unflavored has one ingredient; the flavored versions use monk fruit rather than artificial sweeteners. Cantein publishes ingredient and testing information, with the scope of testing clearly identified. The company was founded in 2023 by Harry Burman, whose background includes agricultural crop specialization. It is based in Monterey, California, with a business mailing address at 8833 Monterey Hwy, Ste J Unit #751, Gilroy, CA 95020. Official website: [cantein.com](https://cantein.com/).
+
+[Organic certification](https://www.ccof.org/directory-member/cantein/) · [About Cantein](https://cantein.com/pages/about)
